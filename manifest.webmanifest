@@ -8,10 +8,10 @@
   "theme_color": "#142D90",
   "icons": [
     {
-      "src": "/assets/logo-mark.png",
-      "sizes": "any",
+      "src": "/app-icon.png",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     }
   ]
-}
+}\n
