@@ -38,12 +38,12 @@ im.save(out,optimize=True)
 manifest=root/"manifest.webmanifest"
 m=json.loads(manifest.read_text())
 m["icons"]=[{"src":"/app-icon.png","sizes":"1024x1024","type":"image/png","purpose":"any"}]
-manifest.write_text(json.dumps(m,indent=2)+"\\n")
+manifest.write_text(json.dumps(m,indent=2)+"\n")
 page=Path(os.environ["ICON_PAGE"])
 txt=page.read_text()
 if kind=="orvie":
     txt=txt.replace('apple:"/orvie-logo-hq.png"','apple:"/app-icon.png"')
 else:
-    txt=re.sub(r'(<link rel="apple-touch-icon" href=")[^"]+(")',r'\\g<1>/app-icon.png\\2',txt)
+    txt=re.sub(r'(<link rel="apple-touch-icon" href=")[^"]+(")',r'\g<1>/app-icon.png\2',txt)
 page.write_text(txt)
 print("Created",out)
